@@ -92,6 +92,9 @@ main:focus { outline: none; }
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* ---------- Header ---------- */
+.credit-bar { padding: 6px var(--gutter); background: var(--teal-950); color: #b9d2cd; font-size: .8rem; line-height: 1.5; text-align: center; }
+.credit-bar a { color: #fff; font-weight: 600; text-underline-offset: 3px; }
+.credit-bar :focus-visible { outline-color: var(--mint-300); }
 .site-header { position: sticky; top: 0; z-index: 50; background: transparent; transition: background .35s, box-shadow .35s; }
 .site-header.scrolled, .menu-open .site-header { background: rgb(251 249 243 / .94); box-shadow: 0 1px 0 var(--line), 0 12px 32px -20px rgb(8 58 64 / .35); }
 @supports (backdrop-filter: blur(1px)) { .site-header.scrolled { background: rgb(251 249 243 / .82); backdrop-filter: blur(18px) saturate(1.5); } .menu-open .site-header { background: var(--ivory); backdrop-filter: none; } }
@@ -113,7 +116,7 @@ main:focus { outline: none; }
 .menu-btn[aria-expanded=true] span:last-child { transform: rotate(-45deg); }
 
 @media (max-width: 999px) {
-  .main-nav { position: absolute; top: 100%; left: 0; right: 0; height: calc(100dvh - 100%); padding: 12px var(--gutter) 40px; background: var(--ivory); overflow-y: auto; visibility: hidden; opacity: 0; transform: translateY(-12px); transition: opacity .3s, transform .4s var(--ease), visibility 0s .4s; }
+  .main-nav { position: absolute; top: 100%; left: 0; right: 0; height: calc(100dvh - 100%); padding: 12px var(--gutter) 80px; background: var(--ivory); overflow-y: auto; visibility: hidden; opacity: 0; transform: translateY(-12px); transition: opacity .3s, transform .4s var(--ease), visibility 0s .4s; }
   .menu-open .main-nav { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
   .menu-open { overflow: hidden; }
   .main-nav li { border-bottom: 1px solid var(--line); }
@@ -459,4 +462,4 @@ body:has(dialog[open]) { overflow: hidden; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal, .js .enter { opacity: 1; transform: none; }
 }
-@media print { .js .reveal { opacity: 1; transform: none; } .site-header, .mobile-bar, .to-top, .preview-bar { display: none; } }
+@media print { .js .reveal { opacity: 1; transform: none; } .site-header, .mobile-bar, .to-top, .preview-bar, .credit-bar { display: none; } }
