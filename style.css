@@ -94,6 +94,7 @@ main:focus { outline: none; }
 /* ---------- Header ---------- */
 .credit-bar { padding: 6px var(--gutter); background: var(--teal-950); color: #b9d2cd; font-size: .8rem; line-height: 1.5; text-align: center; }
 .credit-bar a { color: #fff; font-weight: 600; text-underline-offset: 3px; }
+.credit-cta { display: inline-block; margin-inline: 8px; }
 .credit-bar :focus-visible { outline-color: var(--mint-300); }
 .site-header { position: sticky; top: 0; z-index: 50; background: transparent; transition: background .35s, box-shadow .35s; }
 .site-header.scrolled, .menu-open .site-header { background: rgb(251 249 243 / .94); box-shadow: 0 1px 0 var(--line), 0 12px 32px -20px rgb(8 58 64 / .35); }
@@ -367,6 +368,22 @@ thead th { font-size: .875rem; font-weight: 600; color: var(--ink-soft); padding
 @media (min-width: 900px) { .contact-grid { grid-template-columns: .85fr 1fr; gap: clamp(48px, 7vw, 104px); } .map { min-height: 560px; } }
 
 /* ---------- Footer ---------- */
+.provider { padding-bottom: var(--section); }
+.provider-panel { display: grid; gap: 36px; padding: clamp(32px, 5vw, 64px) clamp(22px, 5vw, 64px); border-radius: var(--r-lg); background: var(--teal-800); color: #cfe4df; }
+.provider-copy { display: grid; gap: 18px; align-content: center; }
+.provider-copy h2 { color: #fff; }
+.provider-copy .btn-row { margin-top: 8px; }
+.provider-btn { background: #fff; color: var(--teal-900); }
+.provider-btn-ghost { border-color: rgb(255 255 255 / .45); color: #fff; }
+.provider-list > div { padding-block: 14px; border-top: 1px solid rgb(255 255 255 / .18); }
+.provider-list > div:first-child { border-top: 0; }
+.provider-list dt { font-size: .9rem; }
+.provider-list dd { color: #fff; font-weight: 700; overflow-wrap: anywhere; }
+.provider-list a { display: inline-block; padding-block: 4px; text-underline-offset: 4px; }
+.provider :focus-visible { outline-color: var(--mint-300); }
+@media (hover: hover) { .provider-btn:hover { background: var(--mint-100); } .provider-btn-ghost:hover { background: rgb(255 255 255 / .1); } }
+@media (min-width: 900px) { .provider-panel { grid-template-columns: 1.2fr 1fr; gap: 64px; } }
+
 .site-footer { background: var(--teal-950); color: #b9d2cd; padding-block: clamp(56px, 7vw, 96px) 28px; border-radius: clamp(56px, 9vw, 130px) 0 0 0; }
 .footer-grid { display: grid; gap: 40px; }
 .site-footer h3 { color: #fff; font-size: 1rem; margin-bottom: 12px; }
